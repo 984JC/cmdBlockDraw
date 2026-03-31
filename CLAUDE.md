@@ -1,18 +1,13 @@
 # CLAUDE.md
 
-This file provides guidance for AI assistants (Claude and others) working with this repository.
+This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
 ## Project Overview
 
-**cmdBlockDraw** is a repository currently in its initial state with no source code committed yet. This document will be updated as the codebase evolves. Use the sections below as the expected conventions and workflows to follow when contributing.
+**cmdBlockDraw** is a repository currently in its initial state with no source code committed yet. This document will be updated as the codebase evolves.
 
----
-
-## Repository Status
-
-- **State**: Empty / initial setup — no source files exist yet.
-- **Remote**: `984JC/cmdBlockDraw` on GitHub.
-- **Active development branch**: `claude/add-claude-documentation-dgXzy`
+- **Remote**: `984JC/cmdBlockDraw` on GitHub
+- **Active development branch**: `claude/init-project-bdwiy`
 
 ---
 
@@ -36,43 +31,7 @@ This file provides guidance for AI assistants (Claude and others) working with t
 
 ---
 
-## Development Workflow
-
-Since the project is in its initial phase, the following conventions should be established as code is added:
-
-### Setting Up the Project
-```bash
-# Clone the repository
-git clone <repo-url>
-cd cmdBlockDraw
-
-# Install dependencies (update once package manager is chosen)
-# e.g., npm install / pip install -r requirements.txt / cargo build
-```
-
-### Running the Project
-```bash
-# To be documented once entry point is established
-```
-
-### Running Tests
-```bash
-# To be documented once test framework is chosen
-```
-
-### Building
-```bash
-# To be documented once build system is established
-```
-
----
-
 ## Code Conventions
-
-### General
-- Prefer clarity over cleverness — code should be easy to read at a glance
-- Keep functions small and focused on a single responsibility
-- Avoid introducing external dependencies unless clearly necessary
 
 ### File Organization
 - Source files go in `src/`
@@ -81,38 +40,17 @@ cd cmdBlockDraw
 - Documentation goes in `docs/`
 
 ### Naming
-- Use descriptive names; avoid abbreviations unless universally understood
 - Constants: `UPPER_SNAKE_CASE`
 - Functions/variables: `camelCase` (JS/TS) or `snake_case` (Python/Rust)
 - Classes/types: `PascalCase`
 
 ---
 
-## AI Assistant Guidelines
-
-When working in this repository as an AI assistant:
-
-1. **Read before editing** — always read a file before modifying it.
-2. **Minimal changes** — only change what is needed for the task at hand; avoid refactoring unrelated code.
-3. **No speculative features** — do not add functionality that was not requested.
-4. **No force pushes** — never push with `--force` to shared branches.
-5. **Confirm destructive actions** — ask before deleting files, dropping data, or resetting history.
-6. **Commit on the correct branch** — always verify you are on the designated feature branch before committing.
-7. **Keep CLAUDE.md current** — update this file whenever the project structure, workflow, or conventions change significantly.
-
----
-
 ## Updating This File
 
-When the project gains source code, update the following sections:
-
-- [ ] Project overview with actual purpose and feature description
-- [ ] Language and framework used
-- [ ] Setup / install instructions
-- [ ] How to run the project
-- [ ] How to run tests
-- [ ] How to build / package
-- [ ] Architecture overview
-- [ ] Key files and their roles
-- [ ] Environment variables / configuration
-- [ ] Deployment instructions (if applicable)
+When the project gains source code, add:
+- Project purpose and feature description
+- Language and framework
+- Setup/install, run, test, and build commands
+- Architecture overview and key files
+- Environment variables / configuration
